@@ -1,4 +1,6 @@
+import { Link } from 'react-router-dom';
 import Footer from '../nav-bar/footer';
+import './tickets.css';
 import './visit.css' 
 //import "./i18n"
 //import {useTranslation} from "react-i18next";
@@ -23,6 +25,7 @@ function Visit() {
         <><div className="container">
             <div className="ticket-container">
                 <h2>TICKETS</h2>
+                <Link className="buy-link" to="/mia-egypt/tickets">Buy tickets</Link>
                 <div id="a-ticket" className="entry-arab">
                     <div className="no-scale"></div>
                 </div>
