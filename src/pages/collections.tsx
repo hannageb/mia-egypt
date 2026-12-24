@@ -1,10 +1,10 @@
 import './collections.css'
-import Footer from '../nav-bar/footer';
 import { Form } from 'react-bootstrap';
 import React, { useEffect, useState } from 'react';
 import {useTranslation} from "react-i18next";
 import {Item, entireCollection} from './item-card'
 import "../i18n"
+import { Link } from 'react-router-dom';
 
 /**
  * 
@@ -91,7 +91,10 @@ export function ItemCard({item}: {item: Item}){
         <div className="item-container">
             {item.tags.map((tag: string) => (
                 <p key={tag} className="itm-tag" style={{ backgroundColor: item.tagColor }}>{tag === "Mamluk-Ottoman" ? t("mamlukOttoman_tag") : tag === "Ottoman-Muhammad Ali" ? t("ottomanMuhammadAli_tag") : t(tag.toLowerCase())}</p>))}
-            <button className="expand" onClick={() => {openTab()}}>☰</button><img className="itm-img" src={item.img} alt={item.name} onMouseEnter={() => setVisiblity(true)} onMouseLeave={() => setVisiblity(false)}></img>
+            <Link to={`/mia-egypt/artifact/${item.name}`}>
+                <button className="expand" onClick={() => {openTab()}}>☰</button>
+                <img className="itm-img" src={item.img} alt={item.name} onMouseEnter={() => setVisiblity(true)} onMouseLeave={() => setVisiblity(false)}></img>
+            </Link>
             {popup}
             <SideBar/>
         </div> 
@@ -197,7 +200,7 @@ export function Collections(){
                 {visibleItems.map((item) => (<ItemCard key={item.id} item={item} />))}
             </div>
         </div>
-        <Footer/></>
+        </>
     );
 }
 

@@ -57,7 +57,7 @@ function Tickets() {
   );
 
   return (
-    <>
+    <div className="tickets-container">
       <main className="tickets" dir={ar ? 'rtl' : 'ltr'}>
         <h1>{done ? t.done : t.title}</h1>
         {done ? (
@@ -102,7 +102,7 @@ function Tickets() {
         )}
       </main>
       <Footer />
-    </>
+    </div>
   );
 }
 

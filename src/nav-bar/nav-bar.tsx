@@ -14,7 +14,7 @@ function Navigation() {
       <NavLink to="mia-egypt/"><img src="logos/icon.png" alt="icon" className="icon"></img></NavLink>
       <nav>
         <ul className="nav_links">
-          <li><NavLink to="mia-egypt/visit" style={({isActive}) => (
+          <li><NavLink to="mia-egypt/tickets" style={({isActive}) => (
             isActive ? {fontWeight: 'bold',} :{})}>{t("visit")}</NavLink></li>
           <li><NavLink to="mia-egypt/collections" style={({isActive}) => (
             isActive ? {fontWeight: 'bold',}:{})}>{t("collections")}</NavLink></li>

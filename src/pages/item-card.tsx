@@ -192,7 +192,7 @@ export const entireCollection: Item[] = [
         7, 11, 19,
         ["Rashidun", "Stones"],
         "#663e1d",
-        "items/tombstone.jpg",
+        'items/tombstone.jpg',
         'tombstone_desc',
         1508
     )

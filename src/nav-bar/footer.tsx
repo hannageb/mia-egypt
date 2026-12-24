@@ -13,7 +13,7 @@ function Footer() {
           <ul className="pages">
             <li><NavLink to="/mia-egypt" style={({isActive}) => (
             isActive ? {fontWeight: 'bold',} :{})}>{t('Home')}</NavLink></li>
-            <li><NavLink to="/mia-egypt/visit" style={({isActive}) => (
+            <li><NavLink to="/mia-egypt/tickets" style={({isActive}) => (
             isActive ? {fontWeight: 'bold',} :{})}>{t('Visit')}</NavLink></li>
             <li><NavLink to="/mia-egypt/collections" style={({isActive}) => (
             isActive ? {fontWeight: 'bold',} :{})}>{t('Collections')}</NavLink></li>
